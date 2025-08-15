@@ -26,7 +26,7 @@ hello-java-maven/
 
 \- Java 17
 
-\- Maven 3.8.6
+\- Maven_3.9.11
 
 \- Jenkins (CI/CD)
 
