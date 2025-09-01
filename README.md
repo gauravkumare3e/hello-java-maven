@@ -4,10 +4,15 @@ This project is used as a demo for Jenkins CI/CD pipeline to understand build au
 
 📂 Project Structure
 hello-java-maven/
+
 ├── pom.xml
+
 └── src/
+
     └── main/
+    
         └── java/
+        
             └── HelloWorld.java
 
 🛠 Tools & Technologies
@@ -21,6 +26,7 @@ hello-java-maven/
 🐙 Git & GitHub
 
 ▶ How to Run
+
 1️⃣ Clone the repository
 git clone https://github.com/gauravkumare3e/hello-java-maven.git
 cd hello-java-maven
@@ -45,7 +51,6 @@ Build the project using Maven (clean package).
 Archive and generate JAR files as artifacts.
 
 📌 About
-
 A Hello World Java Maven project designed for learning Jenkins CI/CD pipelines.
 Perfect for beginners in DevOps & Cloud 🚀.
 
